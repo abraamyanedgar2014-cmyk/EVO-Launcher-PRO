@@ -1,8 +1,7 @@
-com.evo.launcher.pro
-package com.evo.launcher
+
+package com.evo.launcher.pro
 
 import androidx.compose.foundation.background
-import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
@@ -27,7 +26,7 @@ fun ModStore() {
     val mods = listOf(
         EvoMod("Sodium", "Optimization", "Улучшение FPS"),
         EvoMod("Lithium", "Optimization", "Оптимизация игры"),
-        EvoMod("FerriteCore", "Optimization", "Снижение потребления RAM"),
+        EvoMod("FerriteCore", "Optimization", "Экономия RAM"),
         EvoMod("Iris Shaders", "Visuals", "Поддержка шейдеров"),
         EvoMod("Mod Menu", "Utility", "Управление модами"),
         EvoMod("AppleSkin", "Utility", "Информация о еде")
@@ -47,10 +46,7 @@ fun ModStore() {
             style = MaterialTheme.typography.headlineMedium
         )
 
-        Text(
-            "Все моды бесплатно",
-            color = Color.LightGray
-        )
+        Text("Все моды бесплатно", color = Color.LightGray)
 
         Spacer(Modifier.height(16.dp))
 
@@ -63,7 +59,9 @@ fun ModStore() {
 
         Spacer(Modifier.height(12.dp))
 
-        LazyColumn(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+        LazyColumn(
+            verticalArrangement = Arrangement.spacedBy(10.dp)
+        ) {
             items(mods.filter {
                 it.name.contains(search, ignoreCase = true) ||
                 it.category.contains(search, ignoreCase = true)
@@ -81,14 +79,8 @@ fun ModStore() {
                             color = EvoPurple,
                             style = MaterialTheme.typography.titleLarge
                         )
-                        Text(
-                            mod.category,
-                            color = Color.White
-                        )
-                        Text(
-                            mod.description,
-                            color = Color.LightGray
-                        )
+                        Text(mod.category, color = Color.White)
+                        Text(mod.description, color = Color.LightGray)
                     }
                 }
             }
