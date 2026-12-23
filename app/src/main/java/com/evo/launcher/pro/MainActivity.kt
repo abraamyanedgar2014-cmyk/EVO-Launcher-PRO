@@ -106,7 +106,7 @@ fun HomePage() {
 
         Text(
             "WELCOME TO EVO",
-            color = Color.White,
+            color = Color.White
             style = MaterialTheme.typography.headlineMedium
         )
 
