@@ -79,7 +79,7 @@ fun EvoApp() {
                 horizontalArrangement =
                     Arrangement.SpaceBetween
             ) {
-                listOf("HOME", "VISUALS", "SETTINGS")
+                listOf("HOME", "VISUALS", "STORE", "SETTINGS")
                     .forEach { item ->
                         TextButton(
                             onClick = { page = item }
