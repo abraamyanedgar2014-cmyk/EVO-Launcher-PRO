@@ -66,7 +66,7 @@ fun EvoApp() {
 
             Spacer(Modifier.height(35.dp))
 
-            when (page) {
+                        when (page) {
                 "HOME" -> HomePage()
                 "VISUALS" -> VisualPage()
                 "SETTINGS" -> SettingsPage()
